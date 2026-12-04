@@ -12,7 +12,6 @@ import hashlib
 import json
 import math
 import random
-from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
@@ -43,10 +42,6 @@ def iso(value: datetime | None) -> str:
 
 def date_key(value: datetime) -> int:
     return int(value.astimezone(timezone.utc).strftime("%Y%m%d"))
-
-
-def time_key(value: datetime) -> int:
-    return int(value.astimezone(timezone.utc).strftime("%H%M"))
 
 
 def choose_weighted(rng: random.Random, values: list[Any], weights: list[float]) -> Any:
@@ -232,14 +227,6 @@ def random_timestamp(rng: random.Random, days: list[datetime]) -> datetime:
     day = choose_weighted(rng, days, day_weights)
     hour = choose_weighted(rng, list(range(24)), [0.35,0.3,0.25,0.25,0.3,0.5,0.8,1.2,1.5,1.7,1.8,1.8,1.6,1.7,1.8,1.9,1.8,1.6,1.2,0.9,0.7,0.55,0.45,0.4])
     return day + timedelta(hours=hour, minutes=rng.randrange(60), seconds=rng.randrange(60))
-
-
-def normalize_label(value: str, domain: str) -> str:
-    if domain == "severity":
-        mapping = {"info": "Informational", "informational": "Informational", "low": "Low", "baixo": "Low", "medium": "Medium", "medio": "Medium", "médio": "Medium", "high": "High", "alto": "High", "critical": "Critical", "critico": "Critical", "crítico": "Critical"}
-    else:
-        mapping = {"new": "New", "novo": "New", "active": "Active", "ativo": "Active", "contained": "Contained", "contido": "Contained", "resolved": "Resolved", "resolvido": "Resolved", "closed": "Closed", "fechado": "Closed"}
-    return mapping[value.strip().lower()]
 
 
 def generate() -> dict[str, Any]:
