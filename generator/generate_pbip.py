@@ -6,7 +6,6 @@ import csv
 import hashlib
 import json
 import re
-import shutil
 import uuid
 from pathlib import Path
 
