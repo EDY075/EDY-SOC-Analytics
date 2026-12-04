@@ -11,6 +11,10 @@ Camada analítica profissional de SOC construída em Power BI com dados 100% sin
 
 https://github.com/user-attachments/assets/302fff4b-3ddc-4d52-acdb-c1462668fe18
 
+![Command Center — página 1 do dashboard](<screenshots/desktop-final/1. Command Center.png>)
+
+> Demonstração por capturas e PDF exportado: não há link público do relatório no Power BI Service (a publicação no Service não foi executada).
+
 ## Visão em 60 segundos
 
 O EDY SOC Analytics transforma a cadeia **evento → alerta → incidente → resposta** em uma narrativa de dez páginas para Blue Team. Ele mostra prioridade, backlog, SLA, relógios do ciclo de vida, exposição de ativos, comportamento ATT&CK, ruído de detecção e qualidade da fonte. Tudo é auditável em PBIP/PBIR/TMDL e nenhum log, banco, segredo ou credencial operacional foi usado.
