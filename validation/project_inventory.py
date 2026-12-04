@@ -10,8 +10,6 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
-REPORT_DEFINITION = ROOT / "powerbi" / "EDY SOC Analytics.Report" / "definition"
-MODEL_DEFINITION = ROOT / "powerbi" / "EDY SOC Analytics.SemanticModel" / "definition"
 
 EXPECTED_INVENTORY = {
     "pages": 10,
