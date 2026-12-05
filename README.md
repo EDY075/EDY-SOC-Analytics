@@ -240,4 +240,4 @@ Alto contraste do Windows e leitor de tela permanecem validações manuais. O pr
 **Edmilson Gomes** — portfólio em Power BI, Blue Team e Segurança da Informação.
 [GitHub EDY075](https://github.com/EDY075) · [Release v1.1.0](https://github.com/EDY075/EDY-SOC-Analytics/releases/tag/v1.1.0)
 
-Este repositório permanece sem arquivo de licença. Os materiais em `linkedin-post/` são recursos de portfólio e não representam publicação automática em redes sociais.
+Licenciado sob a licença MIT — veja o arquivo LICENSE. Os materiais em `linkedin-post/` são recursos de portfólio e não representam publicação automática em redes sociais.
